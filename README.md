@@ -1,6 +1,6 @@
 # Awesome Local AI Coworkers - Desktop AI Coworkers That Run on Your Machine
 
-[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://github.com/amardeeplakshkar/awesome-local-ai-coworkers/pulls) [![License: CC0-1.0](https://img.shields.io/badge/License-CC0--1.0-lightgrey.svg)](https://github.com/amardeeplakshkar/awesome-local-ai-coworkers/blob/main/LICENSE) [![Entries](https://img.shields.io/badge/Entries-39-blue.svg)](https://github.com/amardeeplakshkar/awesome-local-ai-coworkers)
+[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://github.com/amardeeplakshkar/awesome-local-ai-coworkers/pulls) [![License: CC0-1.0](https://img.shields.io/badge/License-CC0--1.0-lightgrey.svg)](https://github.com/amardeeplakshkar/awesome-local-ai-coworkers/blob/main/LICENSE) [![Entries](https://img.shields.io/badge/Entries-40-blue.svg)](https://github.com/amardeeplakshkar/awesome-local-ai-coworkers)
 
 A curated list of 39 local AI coworker tools - OpenWorker, Claude Cowork, Kuse Cowork, Rowboat, Eigent and more desktop AI coworkers that run on your own machine and do real work across your files and apps. Every entry verified.
 
@@ -70,6 +70,7 @@ An AI coworker does more than chat: it researches, writes, reviews code, organis
 | [OpenBot](https://github.com/CopilotKit/OpenBot) | Self-hostable AI coworker workspace from CopilotKit where each Bot gets its own computer, browser and files, with approvals. 
 | [Roppo](https://github.com/pythc/agent-hub) | Free open-source Apache-2.0 local-first workspace where one router coordinates independent agent workers in git worktrees, with persistent conversations and an embedded browser |
 | [Pi Roam](https://github.com/earendil-works/pi) | Free open-source MIT agentic operating system in public alpha that runs on your own machine and lets several people build and run agent apps together from a browser |
+| [kwant](https://github.com/alexsergivan/kwant) | Open-source (AGPL-3.0), self-hosted team of AI agents in one Rust binary, where bots share chats, hand work to each other with @mentions, run scheduled routines and ask before risky steps. |
 
 ## Related Lists
 
