@@ -42,6 +42,7 @@ An AI coworker does more than chat: it researches, writes, reviews code, organis
 | [Agent Rocko](https://github.com/aivrar/AgentRocko) | Free open-source MIT local-first desktop AI workspace that runs Claude Code, Codex, Antigravity and Grok agents with cross-model review and drives local models on your own hardware |
 | [Raycast Agents](https://www.raycast.com/agents) | Free Mac app that runs Claude Code and Codex side by side in one workspace with worktrees, code review and automations, using the Claude or ChatGPT subscription you already pay for. |
 | [Freefall](https://github.com/walidboulanouar/freefall) | Free open-source MIT voice and screen agent for Mac, Windows and Linux that talks, watches your screen and clicks, with any model including a local one |
+| [Skyfall](https://github.com/PycKamil/skyfall) | Free open-source MIT local-first macOS computer-use agent that reads your screen and plans on the Apple Neural Engine with a local Gemma model, asking first before it acts. |
 
 ## Personal Agents and Harnesses
 
@@ -71,7 +72,6 @@ An AI coworker does more than chat: it researches, writes, reviews code, organis
 | [Roppo](https://github.com/pythc/agent-hub) | Free open-source Apache-2.0 local-first workspace where one router coordinates independent agent workers in git worktrees, with persistent conversations and an embedded browser |
 | [Pi Roam](https://github.com/earendil-works/pi) | Free open-source MIT agentic operating system in public alpha that runs on your own machine and lets several people build and run agent apps together from a browser |
 | [kwant](https://github.com/alexsergivan/kwant) | Open-source (AGPL-3.0), self-hosted team of AI agents in one Rust binary, where bots share chats, hand work to each other with @mentions, run scheduled routines and ask before risky steps. |
-| [Skyfall](https://github.com/PycKamil/skyfall) | Free open-source MIT local-first macOS computer-use agent that reads your screen and plans on the Apple Neural Engine with a local Gemma model, asking first before it acts. |
 
 ## Related Lists
 
