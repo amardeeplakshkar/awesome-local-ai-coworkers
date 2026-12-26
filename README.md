@@ -1,16 +1,16 @@
 # Awesome Local AI Coworkers - Desktop AI Coworkers That Run on Your Machine
 
-[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://github.com/amardeeplakshkar/awesome-local-ai-coworkers/pulls) [![License: CC0-1.0](https://img.shields.io/badge/License-CC0--1.0-lightgrey.svg)](https://github.com/amardeeplakshkar/awesome-local-ai-coworkers/blob/main/LICENSE) [![Entries](https://img.shields.io/badge/Entries-42-blue.svg)](https://github.com/amardeeplakshkar/awesome-local-ai-coworkers)
+[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://github.com/amardeeplakshkar/awesome-local-ai-coworkers/pulls) [![License: CC0-1.0](https://img.shields.io/badge/License-CC0--1.0-lightgrey.svg)](https://github.com/amardeeplakshkar/awesome-local-ai-coworkers/blob/main/LICENSE) [![Entries](https://img.shields.io/badge/Entries-43-blue.svg)](https://github.com/amardeeplakshkar/awesome-local-ai-coworkers)
 
-A curated list of 42 local AI coworker tools - OpenWorker, Claude Cowork, Kuse Cowork, Rowboat, Eigent and more desktop AI coworkers that run on your own machine and do real work across your files and apps. Every entry verified.
+A curated list of 43 local AI coworker tools - OpenWorker, Claude Cowork, Kuse Cowork, Rowboat, Eigent and more desktop AI coworkers that run on your own machine and do real work across your files and apps. Every entry verified.
 
 ## Why This List
 
-An AI coworker does more than chat: it researches, writes, reviews code, organises folders and runs scheduled jobs, then hands back finished work. The best ones run on your own machine, with your own model key or a local model, and ask before acting. This list keeps it simple: 42 local AI coworker tools, covering desktop coworkers, personal agents and harnesses, and team workspaces. Tools that only chat with a model, or only run models locally, do not fit this list. Each entry is one line: name, what it does, and link.
+An AI coworker does more than chat: it researches, writes, reviews code, organises folders and runs scheduled jobs, then hands back finished work. The best ones run on your own machine, with your own model key or a local model, and ask before acting. This list keeps it simple: 43 local AI coworker tools, covering desktop coworkers, personal agents and harnesses, and team workspaces. Tools that only chat with a model, or only run models locally, do not fit this list. Each entry is one line: name, what it does, and link.
 
 ## Contents
 
-- [Desktop Coworkers](#desktop-coworkers) - 23 desktop AI coworkers
+- [Desktop Coworkers](#desktop-coworkers) - 24 desktop AI coworkers
 - [Personal Agents and Harnesses](#personal-agents-and-harnesses) - 11 personal agents and harnesses
 - [Team Coworker Workspaces](#team-coworker-workspaces) - 8 team coworker workspaces
 - [Related Lists](#related-lists)
@@ -44,6 +44,7 @@ An AI coworker does more than chat: it researches, writes, reviews code, organis
 | [Freefall](https://github.com/walidboulanouar/freefall) | Free open-source MIT voice and screen agent for Mac, Windows and Linux that talks, watches your screen and clicks, with any model including a local one |
 | [Skyfall](https://github.com/PycKamil/skyfall) | Free open-source MIT local-first macOS computer-use agent that reads your screen and plans on the Apple Neural Engine with a local Gemma model, asking first before it acts. |
 | [Coworker](https://github.com/donvito/coworker) | Free open-source Apache-2.0 desktop AI coworker for Mac, Windows and Linux that runs a team of agents on local models via Ollama or LM Studio, with skills, memory, schedules and approvals. |
+| [OpenOrion](https://github.com/joakxx7/OpenOrion) | Free MIT-licensed voice and desktop assistant for Windows that runs local models via Ollama or llama.cpp, organizes files and apps, and supports coding and multi-step tasks. |
 
 ## Personal Agents and Harnesses
 
