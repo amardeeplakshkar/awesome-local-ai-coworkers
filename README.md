@@ -66,8 +66,6 @@ An AI coworker does more than chat: it researches, writes, reviews code, organis
 | [localdive](https://github.com/EschatiaLabs/localdive) | Free open-source voice computer-use agent for Mac, Windows and Linux that listens, clicks and types with local models on your own machine. |
 | [NanoTeams](https://github.com/jmstajim/NanoTeams) | Free open-source macOS app where local models via Ollama, LM Studio or Splash work as multi-agent teams on your files, with an autonomous supervisor. |
 | [Gesit](https://gesit.azvya.dev/en) | Free open-source MIT desktop agent that gives the AI app you already use hands, eyes and ears over MCP, seeing your screen and clicking and typing in your browser and apps, asking first before risky actions. |
-
-
 | [Notchi](https://notch.website) | Local-first personal AI for Mac (macOS 14+) in the notch and menu bar, with chats stored on your Mac, managed models or bring your own key, and connectors/MCP client support. Free forever if downloaded and claimed by 2026-12-31, then $19 one-time |
 
 ## Team Coworker Workspaces
