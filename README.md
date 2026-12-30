@@ -1,17 +1,17 @@
 # Awesome Local AI Coworkers - Desktop AI Coworkers That Run on Your Machine
 
-[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://github.com/amardeeplakshkar/awesome-local-ai-coworkers/pulls) [![License: CC0-1.0](https://img.shields.io/badge/License-CC0--1.0-lightgrey.svg)](https://github.com/amardeeplakshkar/awesome-local-ai-coworkers/blob/main/LICENSE) [![Entries](https://img.shields.io/badge/Entries-48-blue.svg)](https://github.com/amardeeplakshkar/awesome-local-ai-coworkers)
+[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://github.com/amardeeplakshkar/awesome-local-ai-coworkers/pulls) [![License: CC0-1.0](https://img.shields.io/badge/License-CC0--1.0-lightgrey.svg)](https://github.com/amardeeplakshkar/awesome-local-ai-coworkers/blob/main/LICENSE) [![Entries](https://img.shields.io/badge/Entries-49-blue.svg)](https://github.com/amardeeplakshkar/awesome-local-ai-coworkers)
 
-A curated list of 48 local AI coworker tools - OpenWorker, Claude Cowork, Kuse Cowork, Rowboat, Eigent and more desktop AI coworkers that run on your own machine and do real work across your files and apps. Every entry verified.
+A curated list of 49 local AI coworker tools - OpenWorker, Claude Cowork, Kuse Cowork, Rowboat, Eigent and more desktop AI coworkers that run on your own machine and do real work across your files and apps. Every entry verified.
 
 ## Why This List
 
-An AI coworker does more than chat: it researches, writes, reviews code, organises folders and runs scheduled jobs, then hands back finished work. The best ones run on your own machine, with your own model key or a local model, and ask before acting. This list keeps it simple: 48 local AI coworker tools, covering desktop coworkers, personal agents and harnesses, and team workspaces. Tools that only chat with a model, or only run models locally, do not fit this list. Each entry is one line: name, what it does, and link.
+An AI coworker does more than chat: it researches, writes, reviews code, organises folders and runs scheduled jobs, then hands back finished work. The best ones run on your own machine, with your own model key or a local model, and ask before acting. This list keeps it simple: 49 local AI coworker tools, covering desktop coworkers, personal agents and harnesses, and team workspaces. Tools that only chat with a model, or only run models locally, do not fit this list. Each entry is one line: name, what it does, and link.
 
 ## Contents
 
 - [Desktop Coworkers](#desktop-coworkers) - 29 desktop AI coworkers
-- [Personal Agents and Harnesses](#personal-agents-and-harnesses) - 11 personal agents and harnesses
+- [Personal Agents and Harnesses](#personal-agents-and-harnesses) - 12 personal agents and harnesses
 - [Team Coworker Workspaces](#team-coworker-workspaces) - 8 team coworker workspaces
 - [Related Lists](#related-lists)
 - [Contributing](#contributing)
@@ -66,6 +66,9 @@ An AI coworker does more than chat: it researches, writes, reviews code, organis
 | [localdive](https://github.com/EschatiaLabs/localdive) | Free open-source voice computer-use agent for Mac, Windows and Linux that listens, clicks and types with local models on your own machine. |
 | [NanoTeams](https://github.com/jmstajim/NanoTeams) | Free open-source macOS app where local models via Ollama, LM Studio or Splash work as multi-agent teams on your files, with an autonomous supervisor. |
 | [Gesit](https://gesit.azvya.dev/en) | Free open-source MIT desktop agent that gives the AI app you already use hands, eyes and ears over MCP, seeing your screen and clicking and typing in your browser and apps, asking first before risky actions. |
+
+
+| [Notchi](https://notch.website) | Local-first personal AI for Mac (macOS 14+) in the notch and menu bar, with chats stored on your Mac, managed models or bring your own key, and connectors/MCP client support. Free forever if downloaded and claimed by 2026-12-31, then $19 one-time |
 
 ## Team Coworker Workspaces
 
