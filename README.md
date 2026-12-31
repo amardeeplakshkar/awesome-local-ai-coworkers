@@ -82,16 +82,16 @@ An AI coworker does more than chat: it researches, writes, reviews code, organis
 
 ## Related Lists
 
-- [Awesome Long-Running AI Agents](https://github.com/amardeeplakshkar/awesome-long-running-ai-agents) - persistent AI agents
-- [Awesome AI Agents](https://github.com/amardeeplakshkar/awesome-ai-agents) - AI coding agents
-- [Awesome Remote Coding Agents](https://github.com/amardeeplakshkar/awesome-remote-coding-agents) - control coding agents from your phone
-- [Awesome Run LLMs Locally](https://github.com/amardeeplakshkar/awesome-run-llms-locally) - run LLMs locally
-- [Awesome Claude Code Agent Skills](https://github.com/amardeeplakshkar/awesome-claude-code-agent-skills) - agent skills for Claude Code
-- [Awesome Agent Browser Tools](https://github.com/amardeeplakshkar/awesome-agent-browser-tools) - browser tools for AI agents
-- [Awesome Agent Search Tools](https://github.com/amardeeplakshkar/awesome-agent-search-tools) - search tools for AI agents
-- [Awesome AI Agent Chatbots](https://github.com/amardeeplakshkar/awesome-ai-agent-chatbots) - AI agents inside messaging apps
-- [Awesome Free AI Tools](https://github.com/amardeeplakshkar/awesome-free-ai-tools) - free AI tools
-- [Awesome Free LLM APIs](https://github.com/amardeeplakshkar/awesome-free-llm-apis) - best free LLM APIs
+- [Awesome Long-Running AI Agents](https://github.com/amardeeplakshkar/awesome-long-running-ai-agents) - 37 persistent AI agents
+- [Awesome AI Agents](https://github.com/amardeeplakshkar/awesome-ai-agents) - 53 AI coding agents
+- [Awesome Remote Coding Agents](https://github.com/amardeeplakshkar/awesome-remote-coding-agents) - 66 tools to control coding agents from your phone
+- [Awesome Run LLMs Locally](https://github.com/amardeeplakshkar/awesome-run-llms-locally) - 63 tools to run LLMs locally
+- [Awesome Claude Code Agent Skills](https://github.com/amardeeplakshkar/awesome-claude-code-agent-skills) - 85 agent skills for Claude Code
+- [Awesome Agent Browser Tools](https://github.com/amardeeplakshkar/awesome-agent-browser-tools) - 54 browser tools for AI agents
+- [Awesome Agent Search Tools](https://github.com/amardeeplakshkar/awesome-agent-search-tools) - 34 search tools for AI agents
+- [Awesome AI Agent Chatbots](https://github.com/amardeeplakshkar/awesome-ai-agent-chatbots) - 38 AI agents inside messaging apps
+- [Awesome Free AI Tools](https://github.com/amardeeplakshkar/awesome-free-ai-tools) - 75 free AI tools
+- [Awesome Free LLM APIs](https://github.com/amardeeplakshkar/awesome-free-llm-apis) - 63 best free LLM APIs
 
 ## Contributing
 
