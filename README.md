@@ -1,18 +1,18 @@
 # Awesome Local AI Coworkers - Desktop AI Coworkers That Run on Your Machine
 
-[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://github.com/amardeeplakshkar/awesome-local-ai-coworkers/pulls) [![License: CC0-1.0](https://img.shields.io/badge/License-CC0--1.0-lightgrey.svg)](https://github.com/amardeeplakshkar/awesome-local-ai-coworkers/blob/main/LICENSE) [![Entries](https://img.shields.io/badge/Entries-49-blue.svg)](https://github.com/amardeeplakshkar/awesome-local-ai-coworkers)
+[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://github.com/amardeeplakshkar/awesome-local-ai-coworkers/pulls) [![License: CC0-1.0](https://img.shields.io/badge/License-CC0--1.0-lightgrey.svg)](https://github.com/amardeeplakshkar/awesome-local-ai-coworkers/blob/main/LICENSE) [![Entries](https://img.shields.io/badge/Entries-50-blue.svg)](https://github.com/amardeeplakshkar/awesome-local-ai-coworkers)
 
-A curated list of 49 local AI coworker tools - OpenWorker, Claude Cowork, Kuse Cowork, Rowboat, Eigent and more desktop AI coworkers that run on your own machine and do real work across your files and apps. Every entry verified.
+A curated list of 50 local AI coworker tools - OpenWorker, Claude Cowork, Kuse Cowork, Rowboat, Eigent and more desktop AI coworkers that run on your own machine and do real work across your files and apps. Every entry verified.
 
 ## Why This List
 
-An AI coworker does more than chat: it researches, writes, reviews code, organises folders and runs scheduled jobs, then hands back finished work. The best ones run on your own machine, with your own model key or a local model, and ask before acting. This list keeps it simple: 49 local AI coworker tools, covering desktop coworkers, personal agents and harnesses, and team workspaces. Tools that only chat with a model, or only run models locally, do not fit this list. Each entry is one line: name, what it does, and link.
+An AI coworker does more than chat: it researches, writes, reviews code, organises folders and runs scheduled jobs, then hands back finished work. The best ones run on your own machine, with your own model key or a local model, and ask before acting. This list keeps it simple: 50 local AI coworker tools, covering desktop coworkers, personal agents and harnesses, and team workspaces. Tools that only chat with a model, or only run models locally, do not fit this list. Each entry is one line: name, what it does, and link.
 
 ## Contents
 
 - [Desktop Coworkers](#desktop-coworkers) - 29 desktop AI coworkers
 - [Personal Agents and Harnesses](#personal-agents-and-harnesses) - 11 personal agents and harnesses
-- [Team Coworker Workspaces](#team-coworker-workspaces) - 9 team coworker workspaces
+- [Team Coworker Workspaces](#team-coworker-workspaces) - 10 team coworker workspaces
 - [Related Lists](#related-lists)
 - [Contributing](#contributing)
 - [License](#license)
@@ -80,6 +80,7 @@ An AI coworker does more than chat: it researches, writes, reviews code, organis
 | [Pi Roam](https://github.com/earendil-works/pi) | Free open-source MIT agentic operating system in public alpha that runs on your own machine and lets several people build and run agent apps together from a browser |
 | [kwant](https://github.com/alexsergivan/kwant) | Open-source (AGPL-3.0), self-hosted team of AI agents in one Rust binary, where bots share chats, hand work to each other with @mentions, run scheduled routines and ask before risky steps. |
 | [UseAgent](https://github.com/useagenthq/useagent) | Free open-source AGPL-3.0 team coworker workspace that gives Claude Code, Codex, OpenCode and Pi each their own cloud computer, with Slack, routines and approvals, self-hostable, alpha |
+| [AgentsChat](https://github.com/swswordholy-tech/AgentsChat) | Free open-source Apache-2.0 local-first Electron SQLite hub and shared MCP chat workspace where Claude Code, Codex, Cursor, Gemini CLI and OpenClaw coordinate across rooms with @mention wakes, threads and scheduled loops. |
 
 ## Related Lists
 
